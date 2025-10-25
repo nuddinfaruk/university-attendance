@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="226 205 673 639" width="447px" height="434px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="527" y1="492" x2="517" y2="492" style="stroke:#333;stroke-width:1;"/>
+   <line x1="342" y1="574" x2="332" y2="574" style="stroke:#333;stroke-width:1;"/>
+   <line x1="517" y1="492" x2="342" y2="574" style="stroke:#333;stroke-width:1;"/>
+   <line x1="519.5" y1="492" x2="523.03553390593" y2="495.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="519.5" y1="492" x2="523.03553390593" y2="488.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="337" y1="574" x2="340.53553390593" y2="577.53553390593" style="stroke:#333;stroke-width:2;"/>
+   <line x1="337" y1="574" x2="340.53553390593" y2="570.46446609407" style="stroke:#333;stroke-width:2;"/>
+   <line x1="471" y1="270" x2="461" y2="270" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="342" y1="574" x2="332" y2="574" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="461" y1="270" x2="342" y2="574" style="stroke:#c00;stroke-width:1;"/>
+   <line x1="463.5" y1="270" x2="467.03553390593" y2="273.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="463.5" y1="270" x2="467.03553390593" y2="266.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="337" y1="574" x2="340.53553390593" y2="577.53553390593" style="stroke:#c00;stroke-width:2;"/>
+   <line x1="337" y1="574" x2="340.53553390593" y2="570.46446609407" style="stroke:#c00;stroke-width:2;"/>
+   <rect width="131" height="20" x="527" y="442" style="fill:#007;stroke:black;"/>
+   <text width="131" height="20" x="532" y="456" style="fill:#fff;" font-family="Arial" font-size="16px"> attendance</text>
+   <rect width="131" height="20" x="527" y="462" style="fill:#aea;stroke:black;"/>
+   <text width="131" height="20" x="532" y="476" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="131" height="20" x="527" y="482" style="fill:none;stroke:black;"/>
+   <text width="131" height="20" x="532" y="496" style="fill:black;" font-family="Arial" font-size="16px">student_id</text>
+   <rect width="131" height="20" x="527" y="502" style="fill:none;stroke:black;"/>
+   <text width="131" height="20" x="532" y="516" style="fill:black;" font-family="Arial" font-size="16px">total_classes</text>
+   <rect width="131" height="20" x="527" y="522" style="fill:none;stroke:black;"/>
+   <text width="131" height="20" x="532" y="536" style="fill:black;" font-family="Arial" font-size="16px">attended_classes</text>
+   <rect width="101" height="20" x="471" y="220" style="fill:#007;stroke:black;"/>
+   <text width="101" height="20" x="476" y="234" style="fill:#fff;" font-family="Arial" font-size="16px"> performance</text>
+   <rect width="101" height="20" x="471" y="240" style="fill:#aea;stroke:black;"/>
+   <text width="101" height="20" x="476" y="254" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="101" height="20" x="471" y="260" style="fill:none;stroke:black;"/>
+   <text width="101" height="20" x="476" y="274" style="fill:black;" font-family="Arial" font-size="16px">student_id</text>
+   <rect width="101" height="20" x="471" y="280" style="fill:none;stroke:black;"/>
+   <text width="101" height="20" x="476" y="294" style="fill:black;" font-family="Arial" font-size="16px">course</text>
+   <rect width="101" height="20" x="471" y="300" style="fill:none;stroke:black;"/>
+   <text width="101" height="20" x="476" y="314" style="fill:black;" font-family="Arial" font-size="16px">score</text>
+   <rect width="91" height="20" x="241" y="544" style="fill:#007;stroke:black;"/>
+   <text width="91" height="20" x="246" y="558" style="fill:#fff;" font-family="Arial" font-size="16px"> students</text>
+   <rect width="91" height="20" x="241" y="564" style="fill:#aea;stroke:black;"/>
+   <text width="91" height="20" x="246" y="578" style="fill:black;" font-family="Arial" font-size="16px">student_id</text>
+   <rect width="91" height="20" x="241" y="584" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="246" y="598" style="fill:black;" font-family="Arial" font-size="16px">name</text>
+   <rect width="91" height="20" x="241" y="604" style="fill:none;stroke:black;"/>
+   <text width="91" height="20" x="246" y="618" style="fill:black;" font-family="Arial" font-size="16px">department</text>
+</svg>
